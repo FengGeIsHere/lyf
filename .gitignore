@@ -1,0 +1,14 @@
+# Gradle 缓存与版本目录
+.gradle/
+build/
+
+# 本地配置
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Native
+.cxx/
